@@ -1,0 +1,21 @@
+title: Bryce Qian
+description: Bryce Qian 的个人博客
+lang: zh-CN
+url: https://bryceqian.github.io
+baseurl: ""
+timezone: Asia/Shanghai
+markdown: kramdown
+permalink: /blog/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

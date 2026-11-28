@@ -1,0 +1,9 @@
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.bundle/
+/vendor/bundle/
+/Gemfile.lock
+/.agents/
+/.aws/
+/.codex/
