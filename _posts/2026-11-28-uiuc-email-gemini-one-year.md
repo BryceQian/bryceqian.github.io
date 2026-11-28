@@ -5,19 +5,19 @@ date: 2026-11-28 00:00:00 +0800
 tags: [UIUC, Gemini, 学生优惠]
 ---
 
-<!-- 写作说明：将「待填写」替换为实际经历；活动资格、期限和费用请根据申请时的官方说明填写。 -->
+> 注：考虑到实际情况千变万化，本文仅提供一种可能成功的路径。本路径使用UIUC学生身份，完全合法合规。由于实际情况各异，恕不接受相关咨询。
 
 ## 申请前的准备
 
 - **UIUC 邮箱**
-- **Google 账号**：可以是个人账号，未必需要和UIUC邮箱绑定。可以是已经领取过一年会员的账号。
+- **Google 账号**：可以是个人账号，未必需要和UIUC邮箱绑定。**可以是已经领取过一年会员的账号。**
 - **学生身份材料**：UIUC 成绩单 (Transcript)。详见下文
 - **其他条件**：UIUC VPN.
 
 ## UIUC 成绩单的获取
 1. 开启 UIUC VPN
-2. 前往 [UIUC 教务入口](https://experience.elluciancloud.com/illinois/){:target="_blank" rel="noopener noreferrer"}
-3. 点击 View Academic History/UnofficialTranscript
+2. 前往 [UIUC Student Service](https://experience.elluciancloud.com/illinois/){:target="_blank" rel="noopener noreferrer"}
+3. 点击 `View Academic History/UnofficialTranscript`
 ![view academic history]({{ '/assets/images/uiuc-gemini/image.png' | relative_url }})
 4. 跳过种族问题
 ![race]({{ '/assets/images/uiuc-gemini/image-1.png' | relative_url }})
@@ -29,6 +29,7 @@ tags: [UIUC, Gemini, 学生优惠]
 
 访问 [Gemini 学生优惠页面](https://gemini.google/students/){:target="_blank" rel="noopener noreferrer"}
 
+点击对应的学生套餐。
 
 ### 2. 使用 UIUC 邮箱完成学生验证
 
@@ -36,7 +37,7 @@ tags: [UIUC, Gemini, 学生优惠]
 
 ### 3. SheerID失败后申诉
 
-一般来说会显示我们无法确认你的学生身份。接下来点击 Contact Us / Contact SheerID Team，进入此页面
+一般来说会显示我们无法确认你的学生身份。接下来点击 `Contact Us` / `Contact SheerID Team`，进入此页面
 
 ![Contact SheerID]({{ '/assets/images/uiuc-gemini/image-2.png' | relative_url }})
 填写申诉理由。参考标题：Request for Manual Review – Student Verification Appeal.
@@ -44,6 +45,10 @@ tags: [UIUC, Gemini, 学生优惠]
 随后会立刻收到 SheerID 发来的邮件。回复该邮件，附上你刚刚得到的 Transcript. 
 
 等待好消息即可。
+
+## 关于付款信息
+
+可能需要绑定银行卡并开启自动订阅。绑定银行卡后，立即关闭自动续订即可。银行卡需要支持国际支付。建议使用 Visa / Mastercard 信用卡。
 
 ## 致谢
 感谢 Google.  
