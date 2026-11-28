@@ -2,6 +2,8 @@
 
 一个仓库管理整个站点。根路径 `/` 通过 HTML 跳转到 `/blog/`，博客列表由 Jekyll 自动生成，文章地址为 `/blog/<slug>/`。
 
+日常操作、发布更新和故障处理见 [维护指南](MAINTENANCE.md)。
+
 | 文件 | 用途 |
 | --- | --- |
 | `index.html` | 根路径入口。以后可以替换成个人主页，并链接到博客。 |
@@ -54,16 +56,16 @@ date: 2026-11-28 00:00:00 +0800
 
 ## 发布到 GitHub Pages
 
-目标仓库为 `BryceQian/bryceqian.github.io`。如需新建，在 GitHub 创建同名空仓库。使用 GitHub Free 时请选择 Public。
+公开仓库：[BryceQian/bryceqian.github.io](https://github.com/BryceQian/bryceqian.github.io)。网站地址：<https://bryceqian.github.io/>。
 
-在站点目录内运行：
+首次发布后，日常更新在站点目录内运行：
 
 ```sh
-git init -b main
+bundle exec jekyll build
+git status
 git add .
-git commit -m "Initialize personal website"
-git remote add origin https://github.com/BryceQian/bryceqian.github.io.git
-git push -u origin main
+git commit -m "Update blog"
+git push origin main
 ```
 
-打开仓库的 **Settings → Pages**，将 **Source** 设为 **Deploy from a branch**，选择 **main / (root)** 后保存。目标地址是 <https://bryceqian.github.io/>。
+发布源为 **Settings → Pages → Deploy from a branch → main / (root)**。推送后在仓库的 **Actions** 查看构建与部署结果。
