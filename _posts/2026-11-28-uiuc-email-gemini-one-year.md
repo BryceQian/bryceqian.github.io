@@ -52,4 +52,4 @@ tags: [UIUC, Gemini, 学生优惠]
 
 ## 致谢
 感谢 Google.  
-感谢 tofucurd 对本方法的贡献。
+感谢 [tofucurd](https://tofucurd.github.io/){:target="_blank" rel="noopener noreferrer"} 对本方法的贡献。
