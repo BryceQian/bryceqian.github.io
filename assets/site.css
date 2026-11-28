@@ -139,6 +139,12 @@ time {
   overflow-wrap: anywhere;
 }
 
+.blog-note {
+  margin-top: 2rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
 .article-header {
   padding-bottom: 1.75rem;
   margin-bottom: 1.75rem;
