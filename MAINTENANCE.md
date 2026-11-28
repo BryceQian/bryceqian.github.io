@@ -92,6 +92,14 @@ published: false
 
 草稿若推送到公开仓库，源码仍可被访问；`published: false` 只控制网页展示。
 
+## 插入链接
+
+文章中的外部网址使用 Markdown 链接，并附上以下属性，使其在新标签页打开：
+
+```markdown
+[链接名称](https://example.com/){:target="_blank" rel="noopener noreferrer"}
+```
+
 ## 插入图片
 
 将图片放到 `assets/images/<文章英文名>/`，例如：

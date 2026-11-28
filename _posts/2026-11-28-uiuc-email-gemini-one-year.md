@@ -16,7 +16,7 @@ tags: [UIUC, Gemini, 学生优惠]
 
 ## UIUC 成绩单的获取
 1. 开启 UIUC VPN
-2. 前往 https://experience.elluciancloud.com/illinois/
+2. 前往 [UIUC 教务入口](https://experience.elluciancloud.com/illinois/){:target="_blank" rel="noopener noreferrer"}
 3. 点击 View Academic History/UnofficialTranscript
 ![view academic history]({{ '/assets/images/uiuc-gemini/image.png' | relative_url }})
 4. 跳过种族问题
@@ -27,7 +27,7 @@ tags: [UIUC, Gemini, 学生优惠]
 
 ### 1. 进入官方活动页面
 
-访问 https://gemini.google/students/
+访问 [Gemini 学生优惠页面](https://gemini.google/students/){:target="_blank" rel="noopener noreferrer"}
 
 
 ### 2. 使用 UIUC 邮箱完成学生验证
