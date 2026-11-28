@@ -17,7 +17,7 @@ tags: [UIUC, Gemini, 学生优惠]
 ## UIUC 成绩单的获取
 1. 开启 UIUC VPN
 2. 前往 [UIUC Student Service](https://experience.elluciancloud.com/illinois/){:target="_blank" rel="noopener noreferrer"}
-3. 点击 `View Academic History/UnofficialTranscript`
+3. 点击 `View Academic History/Unofficial Transcript`
 ![view academic history]({{ '/assets/images/uiuc-gemini/image.png' | relative_url }})
 4. 跳过种族问题
 ![race]({{ '/assets/images/uiuc-gemini/image-1.png' | relative_url }})
@@ -37,7 +37,7 @@ tags: [UIUC, Gemini, 学生优惠]
 
 ### 3. SheerID失败后申诉
 
-一般来说会显示我们无法确认你的学生身份。接下来点击 `Contact Us` / `Contact SheerID Team`，进入此页面
+一般来说会显示“我们无法确认你的学生身份”。接下来点击 `Contact Us` / `Contact SheerID Team`，进入此页面
 
 ![Contact SheerID]({{ '/assets/images/uiuc-gemini/image-2.png' | relative_url }})
 填写申诉理由。参考标题：Request for Manual Review – Student Verification Appeal.
